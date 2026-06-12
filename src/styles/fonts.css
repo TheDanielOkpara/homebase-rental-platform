@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100;200;300;400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&display=swap');
+
+/* Map Figma Make font references → real fonts */
+@font-face { font-family: 'Geist:Regular';   src: local('Geist'); font-weight: 400; }
+@font-face { font-family: 'Geist:Medium';    src: local('Geist'); font-weight: 500; }
+@font-face { font-family: 'Geist:Semibold';  src: local('Geist'); font-weight: 600; }
+@font-face { font-family: 'Geist:Bold';      src: local('Geist'); font-weight: 700; }
+@font-face { font-family: 'Geist:Black';     src: local('Geist'); font-weight: 900; }
+
+@font-face { font-family: 'Instrument_Serif:Regular'; src: local('Instrument Serif'); font-weight: 400; font-style: normal; }
+@font-face { font-family: 'Instrument_Serif:Italic';  src: local('Instrument Serif'); font-weight: 400; font-style: italic; }
